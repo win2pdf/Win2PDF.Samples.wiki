@@ -7,7 +7,7 @@
 6. At the top of the page, click "Install App to Workspace".
 7. Click Allow.
 8. Copy the generated "Bot User OAuth Access Token". This is the token you need to configure the Win2PDF Send To Slack plug-in.
-https://user-images.githubusercontent.com/6544906/95026632-56ea0c80-0658-11eb-8d02-27c1971dde97.png
+![Win2PDF Copy Bot User OAuth Access Token](https://user-images.githubusercontent.com/6544906/95026632-56ea0c80-0658-11eb-8d02-27c1971dde97.png)
 9. Open the Slack workspace, and select the channel where you would like Win2PDF to send files.  Type “@win2pdf”, and slack will display the Win2PDF App and “not in channel”. Click “Invite Them” to add the Win2PDF App to the channel.
 10. Run "Configure Win2PDF Send To Slack" from the Windows Start Menu, and paste the “Bot User OAuth Access Token” copied in step 8 into the window and click OK. Enter the name of the channel configured in step 9 when prompted.
 11. After installing and configuring the Win2PDF Send To Slack plug-in, you will see a new “Send To Slack” option in the Win2PDF File Save Window. Selecting the “Send To Slack” option will automatically upload the PDF to the Slack channel configured in step 9.
