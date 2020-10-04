@@ -5,7 +5,7 @@
 3. Name the app "Win2PDF" and assign it to a workspace
 4. Click "OAuth & Permissions" (In the left menu)
 5. Under "Scopes -> Bot Token Scopes" click "Add an OAuth Scope" and "files:write" 
-
+![win2pdf slack add an OAth scope](https://user-images.githubusercontent.com/6544906/95026569-ca3f4e80-0657-11eb-991e-9d7bf2c9333b.png)
 6. At the top of the page, click "Install App to Workspace".
 7. Click Allow.
 8. Copy the generated "Bot User OAuth Access Token". This is the token you need to configure the Win2PDF Send To Slack plug-in.
