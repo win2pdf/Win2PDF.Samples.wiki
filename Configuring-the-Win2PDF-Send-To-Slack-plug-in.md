@@ -1,5 +1,5 @@
-# How To Install the Win2PDF App into a Slack Workspace (one-time configuration)
-If Win2PDF is already installed, scroll down to "[How To Give Team Members Access to the Win2PDF Plug in](#how-to-give-additional-team-members-access-to-the-win2pdf-plug-in)".
+# How To Create a Win2PDF App in a Slack Workspace (one-time configuration)
+If the Win2PDF Slack App is already installed, scroll down to "[How To Give Team Members Access to the Win2PDF Plug in](#how-to-give-additional-team-members-access-to-the-win2pdf-plug-in)".
 
 1. Go to [https://api.slack.com/apps](https://api.slack.com/apps)
 2. Click "Create New App"
