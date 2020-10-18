@@ -1,3 +1,5 @@
+### [Download Win2PDF Send To Slack plug-in](https://helpdesk.win2pdf.com/index.php?/Knowledgebase/Article/View/235/0/win2pdf-send-to-slack-plug-in)
+
 # How To Create a Win2PDF App in a Slack Workspace (one-time configuration)
 If the Win2PDF Slack App is already installed, scroll down to "[How To Give Team Members Access to the Win2PDF Plug in](#how-to-give-additional-team-members-access-to-the-win2pdf-plug-in)".
 
